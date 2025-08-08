@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+ <head>
+    <title>Slideshow</title>
+    <body>
+        <section>
+            <img class="myslide" src="17f73a21409bc940785789370408b0d3.jpg" height="500px">
+            <img class="myslide" src="c5fdba11108e1dcd909e3ed8dc671dd0.jpg" height="500px">
+        </section>
+        <script>
+            var myindex=0;
+            slideshow();
+            
+            function slideshow(){
+                var i;
+                var x=document.getElementsByClassName("myslide");
+                for (i=0;i<x.length;i++){
+                    x[i].style.display="none";
+                }
+                myindex++;
+                if(myindex>x.length){myindex=1};
+                x[myindex-1].style.display="block";
+                setTimeout(slideshow ,3000);
+            }
+        </script>
+    </body>
+ </head>
+</html>
